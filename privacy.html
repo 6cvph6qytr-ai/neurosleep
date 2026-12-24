@@ -24,76 +24,90 @@
   .lang-en { color:var(--muted); }
   .lang-en h1, .lang-en h2, .lang-en p, .lang-en li, .lang-en .q { color:inherit; }
   nav a { margin-right: 18px; }
+  main { display:flex; flex-direction:column; }
+  .prefer-en .lang-en { order:-1; color:var(--fg); }
+  .prefer-en .lang-ru { color:var(--muted); }
+  .prefer-en .lang-ru h1, .prefer-en .lang-ru h2, .prefer-en .lang-ru p, .prefer-en .lang-ru li, .prefer-en .lang-ru .q { color:inherit; }
 </style>
+<script>
+  if (!/^(ru|be|kk|uk)/i.test(navigator.language || "")) { document.documentElement.classList.add("prefer-en"); }
+</script>
 </head>
 <body>
 <main>
+<section class="lang-ru" lang="ru">
 <nav><a href="index.html">Сплюшка</a><a href="support.html">Поддержка</a></nav>
 
 <h1>Политика конфиденциальности</h1>
-<div class="date">Сплюшка для iPhone · обновлено 8 сентября 2026</div>
+<div class="date">Сплюшка для iPhone и Apple Watch · обновлено 24 декабря 2026</div>
 
-<p>Короткий ответ: записи сна, имя и возраст ребёнка хранятся только на вашем iPhone. Аккаунта и рекламы нет. Приложение отправляет только обезличенную статистику использования, чтобы мы делали его лучше. Ниже - подробности.</p>
+<p>Записи сна хранятся на вашем iPhone и, если вы пользуетесь приложением на часах, на связанных с ним Apple Watch. Аккаунт не нужен. В приложении нет рекламы. Ниже описано, как работает синхронизация и какие сведения получает сервис статистики AppMetrica.</p>
 
 <h2>Какие данные обрабатываются</h2>
 <p>Имя ребёнка, дата рождения (для расчёта возраста и норм сна), эмодзи-иконка и записи сна (время укладывания, засыпания и пробуждения), которые вы вводите сами.</p>
 
 <h2>Где хранятся данные</h2>
-<p>Всё это лежит только на вашем устройстве, в защищённом хранилище приложения. Приложение не требует аккаунта и работает без интернета. Резервная копия устройства (iCloud или компьютер) может содержать данные приложения по правилам Apple.</p>
+<p>На iPhone приложение и его виджеты используют общее локальное хранилище. В зависимости от настроек резервного копирования данные могут попасть в резервную копию устройства.</p>
+<p>При синхронизации с Apple Watch часы сохраняют копию данных. В неё входят профили детей с именем, датой рождения, значком и идентификатором, выбранный профиль, текущий сон, последний совет и записи о сне, который закончился за предыдущие 48 часов. Когда вы нажимаете кнопку на часах, они передают действие и идентификатор профиля на iPhone.</p>
 
-<h2>Анонимная статистика использования</h2>
-<p>Чтобы понимать, какие функции полезны, приложение отправляет обезличенную статистику в сервис AppMetrica (Яндекс): идентификатор установки, модель устройства, версию iOS и приложения, язык и страну, а также события использования вроде «начато укладывание», «открыта история», «включено напоминание» с округлёнными длительностями и возрастной группой ребёнка (например, «4-11 месяцев»).</p>
-<p>Имя ребёнка, точное время и длительность сна и любые данные, по которым можно узнать ребёнка или родителя, не отправляются. Статистика не используется для рекламы и не связывается с вашей личностью. Отчёты о сбоях помогают исправлять ошибки. Обработка данных AppMetrica описана в <a href="https://yandex.ru/legal/metrica_termsofuse/">условиях сервиса Яндекса</a>.</p>
+<h2>Статистика использования</h2>
+<p>Чтобы понимать, какие функции полезны и где возникают ошибки, мы используем AppMetrica (Яндекс). В статистику входят идентификатор установки, модель устройства, версии системы и приложения, язык, страна, сведения о сбоях и действиях в приложении.</p>
+<p>Например, приложение отмечает, указано ли имя, число профилей, возрастную группу, дневной или ночной сон, примерную продолжительность укладывания и сна, вид совета и действия с напоминаниями. Для подписок учитываются просмотр примера дня, выбор тарифа, результат покупки и восстановления, а также код ошибки при сбое покупки.</p>
+<p>Приложение не отправляет в AppMetrica имя ребёнка, дату рождения, точное время и длительность сна. Мы не используем статистику для рекламы. Подробнее об обработке данных можно прочитать в <a href="https://yandex.ru/legal/metrica_termsofuse/">условиях Яндекса</a>.</p>
 
 <h2>Передача третьим лицам</h2>
-<p>Кроме обезличенной статистики в AppMetrica, данные никому не передаются. В приложении нет рекламы и рекламных трекеров.</p>
+<p>Покупки и продления обрабатывает Apple. Для статистики и отчётов о сбоях используется AppMetrica. Рекламных трекеров нет.</p>
 
 <h2>Экспорт</h2>
-<p>PDF-отчёт создаётся на устройстве и отправляется только тем, кому вы решите его отправить через системную шторку «Поделиться».</p>
+<p>PDF-отчёт создаётся во временной папке на устройстве и отправляется только тем, кому вы решите его отправить через системную шторку «Поделиться».</p>
 
 <h2>Удаление данных</h2>
-<p>Удалите ребёнка на экране «Дети» или удалите приложение: все данные исчезнут вместе с ним.</p>
+<p>Чтобы удалить записи ребёнка на iPhone, удалите его профиль на экране «Дети». Копия на часах обновится при следующей синхронизации. Сохранённые отдельно PDF и резервные копии при этом не удаляются.</p>
 
 <h2>Уведомления</h2>
 <p>Напоминание об укладывании планируется локально на устройстве и только после вашего разрешения.</p>
 
 <h2>Дети</h2>
-<p>Приложением пользуются родители. Мы не собираем данные детей: записи хранятся только у вас.</p>
+<p>Приложение предназначено для родителей. В статистике мы видим возрастную группу ребёнка, например от 4 до 11 месяцев. Имени и даты рождения в статистике нет.</p>
 
 <h2>Контакты</h2>
 <p>Вопросы по конфиденциальности: <a href="mailto:korolenko.andrey.g@gmail.com">korolenko.andrey.g@gmail.com</a></p>
 
 <hr>
 
+</section>
 <section class="lang-en" lang="en">
 <h1>Privacy Policy</h1>
-<div class="date">Snoozie for iPhone · updated September 8, 2026</div>
+<div class="date">Snoozie for iPhone and Apple Watch · updated December 24, 2026</div>
 
-<p>Short version: sleep records, the child's name and age stay on your iPhone. There is no account and no advertising. The app only sends anonymous usage statistics so we can improve it.</p>
+<p>Sleep records are stored on your iPhone and, if you use the watch app, on your paired Apple Watch. There is no account or advertising. This page explains how syncing works and what information goes to AppMetrica.</p>
 
 <h2>What data is processed</h2>
 <p>The child's name, date of birth (to calculate age and sleep norms), an emoji icon and the sleep records (settling, falling asleep and waking times) that you enter yourself.</p>
 
 <h2>Where data is stored</h2>
-<p>Only on your device, in the app's protected storage. The app needs no account and works offline. A device backup (iCloud or computer) may include app data under Apple's rules.</p>
+<p>The app and its widgets share local storage on your iPhone. Device backups may include app data, depending on your backup settings.</p>
+<p>If you use the Apple Watch app, your watch stores a copy each time it syncs. This includes child profiles with names, birth dates, icons and identifiers, the selected profile, any ongoing sleep, the latest tip and sleep records that ended in the previous 48 hours. Tapping a button on the watch sends the action and profile identifier back to your iPhone.</p>
 
-<h2>Anonymous usage statistics</h2>
-<p>To learn which features are useful, the app sends anonymous statistics to AppMetrica (Yandex): an installation identifier, device model, iOS and app version, language and country, and usage events such as "settling started", "history opened", "reminder enabled" with rounded durations and the child's age group (for example "4 to 11 months"). The child's name, exact sleep times and durations, and anything that could identify the child or the parent are never sent. Statistics are not used for advertising and are not linked to your identity. Crash reports help us fix bugs. AppMetrica's data processing is described in <a href="https://yandex.com/legal/metrica_termsofuse/">Yandex's terms of service</a>.</p>
+<h2>Usage statistics</h2>
+<p>We use AppMetrica (Yandex) to understand how people use the app and to fix errors. It receives an installation identifier, the device model, system and app versions, language, country, crash reports and app events.</p>
+<p>Examples include whether a name was entered, the number of profiles, age group, nap or night sleep, ranges for settling and sleep duration, the type of tip shown and reminder actions. Subscription events include opening a sample day, choosing a plan, purchase and restore results, and a code if a purchase fails.</p>
+<p>The app does not send your child’s name, birth date, exact sleep times or exact durations to AppMetrica. We do not use analytics for advertising. See <a href="https://yandex.com/legal/metrica_termsofuse/">Yandex’s terms</a> for details on data processing.</p>
 
 <h2>Sharing with third parties</h2>
-<p>Apart from anonymous statistics sent to AppMetrica, data is not shared with anyone. There are no ads and no ad trackers.</p>
+<p>Apple processes purchases and renewals. AppMetrica provides usage statistics and crash reports. The app has no advertising trackers.</p>
 
 <h2>Export</h2>
-<p>The PDF report is generated on the device and goes only to the people you choose through the system share sheet.</p>
+<p>The PDF report is generated in a temporary folder on your device and goes only to the people you choose through the system share sheet.</p>
 
 <h2>Deleting data</h2>
-<p>Delete the child on the "Children" screen or delete the app: all data goes with it.</p>
+<p>To delete a child’s records on your iPhone, remove their profile on the Children screen. Your watch updates its copy the next time it syncs. This does not delete separately saved PDFs or backups.</p>
 
 <h2>Notifications</h2>
 <p>Bedtime reminders are scheduled locally on the device and only after you grant permission.</p>
 
 <h2>Children</h2>
-<p>The app is used by parents. We do not collect children's data: records stay with you.</p>
+<p>The app is for parents. Statistics include an age group, such as 4 to 11 months. They do not include the child’s name or birth date.</p>
 
 <h2>Contact</h2>
 <p>Privacy questions: <a href="mailto:korolenko.andrey.g@gmail.com">korolenko.andrey.g@gmail.com</a></p>
